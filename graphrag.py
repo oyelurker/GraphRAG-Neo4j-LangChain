@@ -3,7 +3,8 @@ import sys
 import json
 from dotenv import load_dotenv
 from langchain_neo4j import Neo4jGraph
-from langchain_openai import ChatOpenAI
+# from langchain_openai import ChatOpenAI
+from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.prompts import PromptTemplate
 
 # 1. Load keys
@@ -32,7 +33,11 @@ except Exception as e:
     sys.exit(1)
 
 # 3. Setup LLM
-llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+# llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+llm = ChatGoogleGenerativeAI(
+    model="gemini-2.5-flash",
+    temperature=0
+)
 
 # 4. Define Extraction Logic
 kg_prompt = PromptTemplate.from_template("""
