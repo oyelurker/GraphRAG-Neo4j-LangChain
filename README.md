@@ -1,8 +1,12 @@
 # 🕸️ Simple GraphRAG with Neo4j & LangChain
 
 A proof-of-concept implementation of **Graph Retrieval-Augmented Generation (GraphRAG)**. Unlike traditional Vector RAG, this system builds a Knowledge Graph to understand *relationships* between entities for more accurate, grounded answers.
+<img width="1227" height="779" alt="image" src="https://github.com/user-attachments/assets/965cf4ce-1679-4a46-b0db-da34fe169f8d" />
+
 
 This version is configured to support both **Google Gemini**(preffered) and **OpenAI** models for entity extraction and generation.
+
+[?] Try to figure out which llms are able to perform this task??
 
 ---
 
